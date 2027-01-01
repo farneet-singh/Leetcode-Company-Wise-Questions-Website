@@ -75,7 +75,7 @@ function initializeDropdowns(companyData) {
 // Function to update the company logo
 function updateCompanyLogo(companyName) {
   const logoImg = document.getElementById("company-logo");
-  logoImg.src = `https://logo.clearbit.com/${companyName}.com`;
+  logoImg.src = `https://img.loadlogo.com/${companyName}.com`;
   logoImg.style.display = "block";
 }
 
@@ -891,7 +891,7 @@ function displaySearchResults(data, title, link) {
     companyNameCell.style.alignItems = "center";
     
     const companyLogo = document.createElement("img");
-    companyLogo.src = `https://logo.clearbit.com/${company}.com`;
+    companyLogo.src = `https://img.loadlogo.com/${company}.com`;
     companyLogo.style.height = "24px";
     companyNameCell.appendChild(companyLogo);
     companyNameCell.appendChild(
